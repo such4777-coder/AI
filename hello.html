@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>我的第一個程式</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #EEF2F4;
+      color: #23272B;
+      font-family: -apple-system, "PingFang TC", "Microsoft JhengHei", sans-serif;
+      text-align: center;
+    }
+    h1 { font-size: 2rem; margin: 0 0 0.5rem; }
+    #count { font-size: 3.5rem; font-weight: 700; margin: 1.2rem 0; }
+    button {
+      font-size: 1.1rem;
+      padding: 0.7rem 1.8rem;
+      border: 0;
+      border-radius: 8px;
+      background: #2B5F75;
+      color: #fff;
+      cursor: pointer;
+    }
+    button:hover { background: #224C5E; }
+  </style>
+</head>
+<body>
+  <main>
+    <!-- ✏️ 練習 1：把「王小明」改成你的名字 -->
+    <h1>大家好，我是王小明</h1>
+    <p>這是我放上 GitHub 的第一個程式。</p>
+
+    <p id="count">0</p>
+
+    <!-- ✏️ 練習 2：改按鈕上的字 -->
+    <button id="btn">按我 +1</button>
+  </main>
+
+  <script>
+    // 下面這段是 JavaScript 程式：每按一次按鈕，數字就加 1
+    let count = 0;
+    const btn = document.getElementById("btn");
+    const countText = document.getElementById("count");
+
+    btn.addEventListener("click", function () {
+      count = count + 1;              // ✏️ 練習 3：把 1 改成 10，看看會怎樣
+
+      if (count >= 10) {
+        countText.textContent = count + " 🎉 你好有毅力！";   // ✏️ 也可以改這句話
+      } else {
+        countText.textContent = count;
+      }
+    });
+  </script>
+</body>
+</html>
