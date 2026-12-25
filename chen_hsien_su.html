@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>蘇振賢 醫師 (Chen-Hsien Su, M.D., M.B.A., Ph.D.) | 學術與專業履歷</title>
+  <meta name="description" content="蘇振賢醫師（Chen-Hsien Su, M.D., M.B.A., Ph.D.）－雲品診所院長兼乳房外科主治醫師、東海大學數位創意學程碩士班。完整學經歷、專科證照、臨床資歷、跨領域 AI 研究與學術著作。" />
+
+  <!-- Google Fonts: Inter & Noto Sans TC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              DEFAULT: '#1e3a5f',
+              light: '#2c5282',
+              dark: '#152942',
+            },
+            tealaccent: {
+              DEFAULT: '#0f766e',
+              light: '#14b8a6',
+              dark: '#0d5e58',
+            },
+          },
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans TC"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans TC', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* 專為列印與匯出 PDF 設計的樣式 */
+    @media print {
+      @page {
+        size: A4;
+        margin: 13mm 14mm;
+      }
+
+      html, body {
+        background: #ffffff !important;
+        color: #1e293b !important;
+        font-size: 10pt !important;
+        line-height: 1.42 !important;
+      }
+
+      header.no-print,
+      .no-print {
+        display: none !important;
+      }
+
+      .dark body,
+      .dark section,
+      .dark article,
+      .dark .card-surface {
+        background-color: #ffffff !important;
+        color: #1e293b !important;
+        border-color: #cbd5e1 !important;
+      }
+
+      main {
+        padding-top: 0 !important;
+        padding-bottom: 0 !important;
+      }
+
+      section {
+        padding-top: 0.9rem !important;
+        padding-bottom: 0.9rem !important;
+      }
+
+      .print-break-avoid {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      .card-surface {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+
+      a {
+        text-decoration: none !important;
+        color: #1e3a5f !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#f8fafc] text-[#1e293b] dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200">
+
+  <!-- 頂部固定導覽列 -->
+  <header class="no-print sticky top-0 z-50 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#about" class="font-bold text-lg text-[#1e3a5f] dark:text-sky-300 tracking-tight whitespace-nowrap">
+        蘇振賢 醫師 <span class="font-normal text-sm text-slate-500 dark:text-slate-400 hidden sm:inline">Dr. Chen-Hsien Su</span>
+      </a>
+
+      <!-- 桌機導覽連結 -->
+      <nav class="hidden md:flex items-center gap-5 text-sm font-medium text-slate-600 dark:text-slate-300">
+        <a href="#specialties" class="hover:text-[#1e3a5f] dark:hover:text-sky-300 transition-colors">特殊專長</a>
+        <a href="#education" class="hover:text-[#1e3a5f] dark:hover:text-sky-300 transition-colors">學歷</a>
+        <a href="#experience" class="hover:text-[#1e3a5f] dark:hover:text-sky-300 transition-colors">臨床經歷</a>
+        <a href="#projects" class="hover:text-[#1e3a5f] dark:hover:text-sky-300 transition-colors">跨域研究</a>
+        <a href="#publications" class="hover:text-[#1e3a5f] dark:hover:text-sky-300 transition-colors">發表論文</a>
+      </nav>
+
+      <!-- 右側操作：列印 PDF & 主題切換 & 手機選單 -->
+      <div class="flex items-center gap-2">
+        <button
+          onclick="window.print()"
+          class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-[#1e3a5f] hover:bg-[#152942] dark:bg-sky-600 dark:hover:bg-sky-500 text-white shadow-sm transition-colors"
+          title="列印或匯出為 PDF"
+        >
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+          </svg>
+          <span>列印 / PDF</span>
+        </button>
+
+        <button
+          id="theme-toggle-nav"
+          type="button"
+          class="p-2 rounded-lg border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+          aria-label="切換深淺色模式"
+          title="切換深淺色模式"
+        >
+          <svg class="w-4 h-4 hidden dark:block text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+          </svg>
+        </button>
+
+        <button
+          id="mobile-menu-btn"
+          class="md:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
+          aria-label="切換選單"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- 手機版展開導覽選單 -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#specialties" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">特殊專長</a>
+      <a href="#education" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">學歷</a>
+      <a href="#experience" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">臨床與行政經歷</a>
+      <a href="#certifications" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">專科醫師認證</a>
+      <a href="#projects" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">代表性跨域專案與研究</a>
+      <a href="#publications" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">發表論文</a>
+      <a href="#skills" class="block py-1.5 text-slate-700 dark:text-slate-200 hover:text-[#1e3a5f]">技術與工具</a>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 pb-16">
+
+    <!-- 1. Hero 個人簡介區塊 -->
+    <section id="about" class="pt-10 pb-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+        <!-- 個人大頭照框 (上傳 avatar.jpg 即可自動顯示) -->
+        <div class="shrink-0 flex flex-col items-center">
+          <div class="w-36 h-36 sm:w-40 sm:h-40 rounded-2xl overflow-hidden border-4 border-white dark:border-slate-800 shadow-lg bg-slate-100 dark:bg-slate-800">
+            <img
+              src="avatar.jpg"
+              alt="蘇振賢醫師"
+              class="w-full h-full object-cover object-top"
+              onerror="this.onerror=null; this.src='https://placehold.co/320x320/1e3a5f/ffffff?text=C-H+Su%0AMD+MBA+PhD';"
+            />
+          </div>
+          <p class="no-print mt-2 text-[11px] text-slate-400 dark:text-slate-500 text-center max-w-[160px]">
+            放置 <code class="font-mono text-[#0f766e] dark:text-teal-400">avatar.jpg</code> 於 GitHub repo 同目錄即可自動顯示
+          </p>
+        </div>
+
+        <!-- 姓名與簡介 -->
+        <div class="flex-1 text-center md:text-left space-y-3.5">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
+            <span class="w-2 h-2 rounded-full bg-[#0f766e] dark:bg-teal-400"></span>
+            Academic &amp; Clinical Curriculum Vitae
+          </div>
+
+          <div>
+            <h1 class="text-3xl sm:text-4xl font-bold text-[#1e3a5f] dark:text-white tracking-tight">
+              蘇振賢 醫師
+              <span class="block sm:inline font-medium text-lg sm:text-xl text-slate-500 dark:text-slate-400 sm:ml-2">
+                Chen-Hsien Su, M.D., M.B.A., Ph.D.
+              </span>
+            </h1>
+            <p class="mt-2 text-base sm:text-lg font-medium text-slate-700 dark:text-slate-300">
+              雲品診所 院長兼乳房外科主治醫師 <span class="text-slate-400 mx-1">｜</span> 東海大學 數位創意學程碩士班
+            </p>
+          </div>
+
+          <!-- 語言與地點 -->
+          <div class="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-[#0f766e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+              </svg>
+              語言：國語、台語、英語
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-[#0f766e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              台中市, 台灣
+            </span>
+          </div>
+
+          <!-- 快捷連結按鈕 -->
+          <div class="no-print flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
+            <button
+              onclick="window.print()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-[#1e3a5f] hover:bg-[#152942] dark:bg-sky-600 dark:hover:bg-sky-500 text-white shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+              </svg>
+              <span>列印 / 儲存 PDF</span>
+            </button>
+            <a
+              href="#"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-slate-800 hover:bg-slate-700 text-white shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="mailto:your-email@example.com"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-[#0f766e] hover:bg-[#0d5e58] text-white shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 1: 特殊專長 (Clinical Specialties) -->
+    <section id="specialties" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        特殊專長 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Clinical Specialties</span>
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-[#1e3a5f]/10 dark:bg-sky-900/40 text-[#1e3a5f] dark:text-sky-300 font-bold text-sm flex items-center justify-center shrink-0">1</div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">乳癌及乳房疾病診斷與治療</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">手術及非手術治療</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-[#0f766e]/10 dark:bg-teal-900/40 text-[#0f766e] dark:text-teal-300 font-bold text-sm flex items-center justify-center shrink-0">2</div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">乳房超音波檢查及介入</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">乳房超音波檢查及超音波導引穿刺切片及抽吸</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-[#1e3a5f]/10 dark:bg-sky-900/40 text-[#1e3a5f] dark:text-sky-300 font-bold text-sm flex items-center justify-center shrink-0">3</div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">Mammotome（麥瑪通）</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">微創乳房診斷治療</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-8 h-8 rounded-lg bg-[#0f766e]/10 dark:bg-teal-900/40 text-[#0f766e] dark:text-teal-300 font-bold text-sm flex items-center justify-center shrink-0">4</div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">跨領域數位創新與 AI 應用</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">醫療流程 AI 應用與大數據風險預測分析</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: 學歷 (Education) -->
+    <section id="education" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        學歷 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Education</span>
+      </h2>
+
+      <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 pb-4 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">東海大學 數位創意學程碩士班（在學）</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Master's Program in Digital Creativity, Tunghai University</p>
+          </div>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 self-start sm:self-auto whitespace-nowrap">
+            2026/09 – 迄今
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 pb-4 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">中國醫藥大學 臨床醫學研究所 博士畢業</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Ph.D., Graduate Institute of Clinical Medical Science, China Medical University</p>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2010 – 2016（民國 99–105 年）
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 pb-4 border-b border-slate-100 dark:border-slate-800">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">國立中正大學 管理碩士</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">M.B.A., National Chung Cheng University</p>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2007 – 2009（民國 96–98 年）
+          </span>
+        </div>
+
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5">
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">台北醫學大學 醫學士</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">M.D., Taipei Medical University</p>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            1987 – 1994（民國 76–83 年）
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: 臨床與行政經歷 (Clinical & Leadership Experience) -->
+    <section id="experience" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        臨床與行政經歷 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Clinical &amp; Leadership Experience</span>
+      </h2>
+
+      <div class="relative border-l-2 border-slate-200 dark:border-slate-700 ml-3 space-y-5">
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#0f766e] border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">雲品診所 乳房外科醫師兼院長</h3>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 self-start sm:self-auto whitespace-nowrap">
+            2018 – 迄今（民國 107 年 – now）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#1e3a5f] border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">大里仁愛醫院 乳房中心醫師兼主任</h3>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 self-start sm:self-auto whitespace-nowrap">
+            2012 – 2023（民國 101–112 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#1e3a5f] border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">中國醫藥大學附設醫院 乳房外科主治醫師</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2008 – 2012（民國 97–101 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">嘉義基督教醫院 營養支持小組主任</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2006 – 2008（民國 95–97 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">嘉義基督教醫院 一般外科主治醫師</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2003 – 2008（民國 92–97 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 一般外科主治醫師</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2000 – 2003（民國 89–92 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 一般外科總醫師</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            1999 – 2000（民國 88–89 年）
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-950"></span>
+          <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 外科住院醫師</h3>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            1995 – 1999（民國 84–88 年）
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 專科醫師與專業認證 (Board Certifications) -->
+    <section id="certifications" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        專科醫師與專業認證 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Board Certifications</span>
+      </h2>
+
+      <div class="flex flex-wrap gap-2.5">
+        <span class="px-4 py-2 rounded-lg text-sm font-semibold bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 border border-[#1e3a5f]/15 dark:border-sky-700/50">
+          外科專科醫師
+        </span>
+        <span class="px-4 py-2 rounded-lg text-sm font-semibold bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 border border-[#1e3a5f]/15 dark:border-sky-700/50">
+          乳房專科醫師
+        </span>
+        <span class="px-4 py-2 rounded-lg text-sm font-semibold bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 border border-[#0f766e]/20 dark:border-teal-700/50">
+          乳房外科專科醫師
+        </span>
+        <span class="px-4 py-2 rounded-lg text-sm font-semibold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+          消化外科專科醫師
+        </span>
+        <span class="px-4 py-2 rounded-lg text-sm font-semibold bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 border border-[#0f766e]/20 dark:border-teal-700/50">
+          醫用超音波專業認證醫師
+        </span>
+      </div>
+    </section>
+
+    <!-- Section 5: 代表性跨域專案與研究 (Selected Projects & Research) -->
+    <section id="projects" class="py-10 border-b border-slate-200 dark:border-slate-800">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        代表性跨域專案與研究 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Selected Projects &amp; Research</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+        <article class="card-surface print-break-avoid bg-white dark:bg-slate-900 rounded-xl border-t-4 border-t-[#0f766e] border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+          <h3 class="text-[15px] font-bold text-[#1e3a5f] dark:text-white mb-2">
+            台灣職災大數據分析與智慧風險預警系統
+          </h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Balanced Logistic Regression / Calibrated Random Forest / SHAP 可解釋性分析 / HTML+Chart.js 互動式儀表板
+          </p>
+        </article>
+
+        <article class="card-surface print-break-avoid bg-white dark:bg-slate-900 rounded-xl border-t-4 border-t-[#1e3a5f] border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+          <h3 class="text-[15px] font-bold text-[#1e3a5f] dark:text-white mb-2">
+            醫療語音紀錄與住院病歷自動化輔助工作流設計
+          </h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Admission Note 結構化語音轉錄與臨床文書自動化輔助流程
+          </p>
+        </article>
+
+        <article class="card-surface print-break-avoid bg-white dark:bg-slate-900 rounded-xl border-t-4 border-t-[#0f766e] border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+          <h3 class="text-[15px] font-bold text-[#1e3a5f] dark:text-white mb-2">
+            AI 客服資安風險評估與 Prompt Injection 防禦架構研究
+          </h3>
+          <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            探討大型語言模型部署之提示詞注入攻擊風險與多層防護機制
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 6: 發表論文 (Selected Peer-Reviewed Publications) -->
+    <section id="publications" class="py-10 border-b border-slate-200 dark:border-slate-800">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        發表論文 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Selected Peer-Reviewed Publications</span>
+      </h2>
+
+      <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+        <ol class="list-decimal list-outside ml-5 space-y-4 text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+          <li class="print-break-avoid pl-1">
+            <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">Su CH</strong>, Hwang TL, Hsueh C, Jan YY, Chen MF : Solid and Papillary Epithelial Neoplasm of the Pancreas : case report. <em>Formosan J Surg</em> 2000; 33:245-250
+          </li>
+          <li class="print-break-avoid pl-1">
+            S-C Chen, Y-C Cheung, <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">C-H Su</strong>, M-F Chen, T-L Hwang, S Hsueh: Analysis of Sonographic Features for The Differentiation of Benign and Malignant Breast Tumors of Different Sizes. <em>Ultrasound Obstet Gynecol</em> 2004;23:188-193
+          </li>
+          <li class="print-break-avoid pl-1">
+            S-C Chen, Y-C Cheung, Y-F Lo, M-F Chen, T-L Hwang, <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">C-H Su</strong>, S Hsueh : Sonographic Differentiation of Invasive and Intraductal Carcinoma of The Breast. <em>The British Journal of Radiology</em>, 76(2003),600-604
+          </li>
+          <li class="print-break-avoid pl-1">
+            M-C Shieh, C-C Chiang, C-W Tu, C-M Shih, C-S Liao, <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">C-H Su</strong> : Monolobar Caroli's Disease: Report of Two Cases within a Family. <em>Formosan J Surg</em> 2007; 40:136-141
+          </li>
+          <li class="print-break-avoid pl-1">
+            C-W Tu, C-C Chiang, <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">C-H Su</strong> : Bilateral Multiple Phyllodes Tumors of the Breast, "Giant" on One Side: Report of a Case. <em>Formosan J Surg</em> 2008; 41: 27-31
+          </li>
+          <li class="print-break-avoid pl-1">
+            H-C Wang, W-S Chang, R-Y Tsai, C-W Tsai, L-C Liu, <strong class="text-[#1e3a5f] dark:text-sky-300 bg-sky-50 dark:bg-sky-900/30 px-1 rounded">C-H Su</strong>, H-N Cheng, Y-A Tsou, S-S Sun, C-C Lin and D-T Bau. Association between Ataxia Telangiectasia Mutated Gene Polymorphisms and Breast Cancer in Taiwanese Females. <em>Anticancer research</em> 30:5217-5222(2010)
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Section 7: 技術與工具標籤 (Skills & Tools) -->
+    <section id="skills" class="py-10 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        技術與工具標籤 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Skills &amp; Tools</span>
+      </h2>
+
+      <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-5">
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">Clinical Expertise</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200">Clinical Breast Surgery</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200">Breast Ultrasound</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200">Mammotome</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">Data Science &amp; Web Development</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">Python</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">scikit-learn</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">SHAP</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">Chart.js</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">HTML/CSS/JS</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200">Google Colab</span>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2.5">AI Workflows &amp; Visualization</h3>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">No-Code / Low-Code AI Workflows</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">Prompt Engineering</span>
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200">Data Visualization</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+      <div class="text-center sm:text-left">
+        &copy; 2026 蘇振賢醫師 (Chen-Hsien Su) · Optimized for GitHub Pages and PDF printing.
+      </div>
+          <p class="no-print mt-2 text-[11px] text-slate-400 dark:text-slate-500 text-center max-w-[160px]">
+            放置 <code class="font-mono text-[#0f766e] dark:text-teal-400">avatar.jpg</code> 於 GitHub repo 同目錄即可自動替換照片
+          </p>
+        </div>
+
+        <!-- 姓名與簡介 -->
+        <div class="flex-1 text-center md:text-left space-y-3.5">
+          <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0f766e] dark:text-teal-400">
+            <span class="w-2 h-2 rounded-full bg-[#0f766e] dark:bg-teal-400"></span>
+            Academic &amp; Clinical Curriculum Vitae
+          </div>
+
+          <div>
+            <h1 class="text-3xl sm:text-4xl font-bold text-[#1e3a5f] dark:text-white tracking-tight">
+              蘇振賢 醫師
+              <span class="block sm:inline font-medium text-xl sm:text-2xl text-slate-500 dark:text-slate-400 sm:ml-2">
+                Dr. Chen-Hsien Su, M.D., M.B.A.
+              </span>
+            </h1>
+            <p class="mt-2 text-base sm:text-lg font-medium text-slate-700 dark:text-slate-300">
+              乳房外科 主治醫師 <span class="text-slate-400 mx-1">|</span> 大數據分析與機器學習研究者
+            </p>
+          </div>
+
+          <!-- 語言與地點 -->
+          <div class="flex flex-wrap justify-center md:justify-start gap-x-5 gap-y-2 text-sm text-slate-600 dark:text-slate-300">
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-[#0f766e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 016.412 9m6.088 9h7M11 21l5-10 5 10M12.751 5C11.783 10.77 8.07 15.61 3 18.129"/>
+              </svg>
+              語言：國語、台語、英語
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <svg class="w-4 h-4 text-[#0f766e]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              地點：台中市, 台灣
+            </span>
+          </div>
+
+          <!-- 快捷連結按鈕 -->
+          <div class="no-print flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
+            <a
+              href="https://github.com/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-slate-800 hover:bg-slate-700 text-white shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a
+              href="mailto:example@email.com"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-[#0f766e] hover:bg-[#0d5e58] text-white shadow-sm transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <span>Email</span>
+            </a>
+            <button
+              onclick="window.print()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-sm font-medium bg-white dark:bg-slate-800 text-[#1e3a5f] dark:text-sky-200 border border-slate-300 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 transition-colors"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+              </svg>
+              <span>列印 / PDF</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 臨床與專業專長 -->
+    <section id="specialties" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        臨床與專業專長 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Clinical Specialties</span>
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-lg bg-[#1e3a5f]/10 dark:bg-sky-900/40 text-[#1e3a5f] dark:text-sky-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">乳癌及乳房疾病診斷與治療</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">涵蓋手術及非手術治療之整合臨床照護</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-lg bg-[#0f766e]/10 dark:bg-teal-900/40 text-[#0f766e] dark:text-teal-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">乳房超音波檢查與介入</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">乳房超音波檢查及超音波導引穿刺切片與抽吸</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-lg bg-[#1e3a5f]/10 dark:bg-sky-900/40 text-[#1e3a5f] dark:text-sky-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">Mammotome（麥瑪通）</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">微創乳房診斷與腫瘤切除治療</p>
+          </div>
+        </div>
+
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-5 shadow-sm flex items-start gap-3.5">
+          <div class="w-9 h-9 rounded-lg bg-[#0f766e]/10 dark:bg-teal-900/40 text-[#0f766e] dark:text-teal-300 flex items-center justify-center shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white text-[15px]">跨領域數據科學與 AI</h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 mt-1">Python、scikit-learn、SHAP 可解釋性 AI、Chart.js 互動式風險儀表板、低程式碼/無程式碼臨床工作流</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 學歷與專科證照 -->
+    <section id="education" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        學歷與專科證照 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Education &amp; Certifications</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- 學歷 -->
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
+          <h3 class="text-sm font-bold uppercase tracking-wider text-[#0f766e] dark:text-teal-400 pb-2 border-b border-slate-100 dark:border-slate-800">
+            學歷 (Education)
+          </h3>
+
+          <div class="space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="font-bold text-slate-900 dark:text-white">中國醫藥大學 臨床醫學研究所</div>
+                <div class="text-sm text-slate-600 dark:text-slate-300">進修</div>
+              </div>
+              <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 whitespace-nowrap">
+                2010–2016 <span class="hidden sm:inline">/ 民國99–105年</span>
+              </span>
+            </div>
+
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="font-bold text-slate-900 dark:text-white">國立中正大學</div>
+                <div class="text-sm text-slate-600 dark:text-slate-300">管理碩士 (M.B.A.)</div>
+              </div>
+              <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 whitespace-nowrap">
+                2007–2009 <span class="hidden sm:inline">/ 民國96–98年</span>
+              </span>
+            </div>
+
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <div class="font-bold text-slate-900 dark:text-white">台北醫學大學</div>
+                <div class="text-sm text-slate-600 dark:text-slate-300">醫學士 (M.D.)</div>
+              </div>
+              <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 whitespace-nowrap">
+                1987–1994 <span class="hidden sm:inline">/ 民國76–83年</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 專科證照 & 學會會員 -->
+        <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-5">
+          <div>
+            <h3 class="text-sm font-bold uppercase tracking-wider text-[#0f766e] dark:text-teal-400 pb-2 border-b border-slate-100 dark:border-slate-800 mb-3">
+              專科證照 (Board Certifications)
+            </h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 border border-[#1e3a5f]/15 dark:border-sky-700/50">
+                外科專科醫師
+              </span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 border border-[#1e3a5f]/15 dark:border-sky-700/50">
+                乳房專科醫師
+              </span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 border border-[#0f766e]/20 dark:border-teal-700/50">
+                乳房外科專科醫師
+              </span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#0f766e]/10 text-[#0f766e] dark:bg-teal-900/40 dark:text-teal-200 border border-[#0f766e]/20 dark:border-teal-700/50">
+                醫用超音波專業認證醫師
+              </span>
+              <span class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-200 border border-slate-200 dark:border-slate-700">
+                消化外科專科醫師
+              </span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-sm font-bold uppercase tracking-wider text-[#0f766e] dark:text-teal-400 pb-2 border-b border-slate-100 dark:border-slate-800 mb-3">
+              學會會員 (Society Memberships)
+            </h3>
+            <ul class="space-y-1.5 text-sm text-slate-700 dark:text-slate-200">
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#0f766e]"></span>
+                台灣乳房醫學會 (TBCS)
+              </li>
+              <li class="flex items-center gap-2">
+                <span class="w-1.5 h-1.5 rounded-full bg-[#0f766e]"></span>
+                中華民國醫用超音波學會 (SUMROC)
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 臨床與經歷 Timeline -->
+    <section id="experience" class="py-10 border-b border-slate-200 dark:border-slate-800 print-break-avoid">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        臨床與經歷 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Clinical Experience</span>
+      </h2>
+
+      <div class="relative border-l-2 border-slate-200 dark:border-slate-700 ml-3 space-y-5">
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#1e3a5f] border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">中國醫藥大學附設醫院 乳房外科主治醫師</h3>
+          </div>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded bg-[#1e3a5f]/10 text-[#1e3a5f] dark:bg-sky-900/40 dark:text-sky-200 self-start sm:self-auto whitespace-nowrap">
+            2008–2022 / 民國97–111年
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#0f766e] border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">嘉義基督教醫院 營養支持小組主任</h3>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2006–2008 / 民國95–97年
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-[#0f766e] border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">嘉義基督教醫院 一般外科主治醫師</h3>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2003–2008 / 民國92–97年
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 一般外科主治醫師</h3>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            2000–2003 / 民國89–92年
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-400 border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 一般外科總醫師</h3>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            1999–2000 / 民國88–89年
+          </span>
+        </div>
+
+        <div class="relative pl-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300 dark:bg-slate-600 border-2 border-white dark:border-slate-950"></span>
+          <div>
+            <h3 class="font-bold text-slate-900 dark:text-white">林口長庚醫學中心 外科住院醫師</h3>
+          </div>
+          <span class="text-xs font-medium px-2.5 py-1 rounded bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300 self-start sm:self-auto whitespace-nowrap">
+            1995–1999 / 民國84–88年
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 學術論文發表 -->
+    <section id="publications" class="py-10 border-b border-slate-200 dark:border-slate-800">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        學術論文發表 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Selected Peer-Reviewed Publications</span>
+      </h2>
+
+      <div class="card-surface bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
+        <ol class="list-decimal list-outside ml-5 space-y-4 text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+          <li class="print-break-avoid pl-1">
+            <strong class="text-[#1e3a5f] dark:text-sky-300">Su CH</strong>, Hwang TL, Hsueh C, Jan YY, Chen MF. Solid and Papillary Epithelial Neoplasm of the Pancreas: case report. <em>Formosan J Surg</em> 2000; 33:245-250.
+          </li>
+          <li class="print-break-avoid pl-1">
+            S-C Chen, Y-C Cheung, <strong class="text-[#1e3a5f] dark:text-sky-300">C-H Su</strong>, M-F Chen, T-L Hwang, S Hsueh. Analysis of Sonographic Features for The Differentiation of Benign and Malignant Breast Tumors of Different Sizes. <em>Ultrasound Obstet Gynecol</em> 2004; 23:188-193.
+          </li>
+          <li class="print-break-avoid pl-1">
+            S-C Chen, Y-C Cheung, Y-F Lo, M-F Chen, T-L Hwang, <strong class="text-[#1e3a5f] dark:text-sky-300">C-H Su</strong>, S Hsueh. Sonographic Differentiation of Invasive and Intraductal Carcinoma of The Breast. <em>The British Journal of Radiology</em> 2003; 76:600-604.
+          </li>
+          <li class="print-break-avoid pl-1">
+            M-C Shieh, C-C Chiang, C-W Tu, C-M Shih, C-S Liao, <strong class="text-[#1e3a5f] dark:text-sky-300">C-H Su</strong>. Monolobar Caroli's Disease: Report of Two Cases within a Family. <em>Formosan J Surg</em> 2007; 40:136-141.
+          </li>
+          <li class="print-break-avoid pl-1">
+            C-W Tu, C-C Chiang, <strong class="text-[#1e3a5f] dark:text-sky-300">C-H Su</strong>. Bilateral Multiple Phyllodes Tumors of the Breast, "Giant" on One Side: Report of a Case. <em>Formosan J Surg</em> 2008; 41:27-31.
+          </li>
+          <li class="print-break-avoid pl-1">
+            H-C Wang, W-S Chang, R-Y Tsai, C-W Tsai, L-C Liu, <strong class="text-[#1e3a5f] dark:text-sky-300">C-H Su</strong>, H-N Cheng, Y-A Tsou, S-S Sun, C-C Lin, D-T Bau. Association between Ataxia Telangiectasia Mutated Gene Polymorphisms and Breast Cancer in Taiwanese Females. <em>Anticancer Research</em> 2010; 30:5217-5222.
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 6. 近期大數據與 AI 跨領域專案 -->
+    <section id="projects" class="py-10">
+      <h2 class="text-xl font-bold text-[#1e3a5f] dark:text-sky-300 flex items-center gap-2 mb-6">
+        <span class="w-1.5 h-6 rounded-full bg-[#0f766e]"></span>
+        近期大數據與 AI 跨領域專案 <span class="text-sm font-normal text-slate-500 dark:text-slate-400">Data Science &amp; AI Projects</span>
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- 專案 1 -->
+        <article class="card-surface print-break-avoid bg-white dark:bg-slate-900 rounded-xl border-l-4 border-l-[#0f766e] border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-[#1e3a5f] dark:text-white mb-2">
+              台灣職災大數據分析與智慧風險預警系統
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+              基於 <code class="text-xs bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded font-mono">Taiwan_Incident_V1.2</code> 資料集進行無資料洩漏特徵工程、Balanced Logistic Regression 與 Calibrated Random Forest 建模（PR-AUC、F2-Score、Brier Score 評估）及 SHAP 可解釋性分析，並打造互動式風險預警儀表板。
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Python</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">scikit-learn</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">SHAP</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Chart.js</span>
+          </div>
+        </article>
+
+        <!-- 專案 2 -->
+        <article class="card-surface print-break-avoid bg-white dark:bg-slate-900 rounded-xl border-l-4 border-l-[#1e3a5f] border border-slate-200 dark:border-slate-800 p-6 shadow-sm flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-[#1e3a5f] dark:text-white mb-2">
+              臨床語音輔助住院病歷工作流
+            </h3>
+            <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-4">
+              以無程式碼／低程式碼架構設計行動端語音轉 Admission Note 臨床文件輔助流程，結構化整理口述病歷資訊，減輕臨床文書負擔。
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 text-xs">
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">No-code / Low-code</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Clinical Workflow</span>
+            <span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">Admission Note</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 頁尾 -->
+  <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+      <div>
+        &copy; 2026 蘇振賢 醫師 (Dr. Chen-Hsien Su, M.D., M.B.A.) · Taichung, Taiwan
+      </div>
+
+      <button
+        id="theme-toggle"
+        type="button"
+        class="no-print inline-flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-700 transition-colors"
+      >
+        <svg class="w-4 h-4 hidden dark:inline text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+        </svg>
+        <svg class="w-4 h-4 inline dark:hidden text-slate-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+        </svg>
+        <span id="theme-label">深色模式</span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- 互動腳本：主題切換與手機選單 -->
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeToggleBtn = document.getElementById('theme-toggle');
+      const themeToggleNavBtn = document.getElementById('theme-toggle-nav');
+      const themeLabel = document.getElementById('theme-label');
+
+      function applyTheme(theme) {
+        if (theme === 'dark') {
+          htmlEl.classList.add('dark');
+          if (themeLabel) themeLabel.textContent = '淺色模式';
+        } else {
+          htmlEl.classList.remove('dark');
+          if (themeLabel) themeLabel.textContent = '深色模式';
+        }
+      }
+
+      const savedTheme = localStorage.getItem('cv-theme');
+      if (savedTheme) {
+        applyTheme(savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        applyTheme('dark');
+      }
+
+      function toggleTheme() {
+        const nextTheme = htmlEl.classList.contains('dark') ? 'light' : 'dark';
+        applyTheme(nextTheme);
+        localStorage.setItem('cv-theme', nextTheme);
+      }
+
+      if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
+      if (themeToggleNavBtn) themeToggleNavBtn.addEventListener('click', toggleTheme);
+
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+        mobileMenu.querySelectorAll('a').forEach((link) => {
+          link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+          });
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
